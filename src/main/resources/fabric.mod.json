@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "boosterseat",
+	"version": "${version}",
+	"name": "BoosterSeat",
+	"description": "Look at the Title... BoosterSeat adds new Vanilla-Style Blocks and Items to Boost your Experience!",
+	"authors": [
+		"harveycsy"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/boosterseat/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.csy.boosterseat.BoosterSeat"
+		],
+		"client": [
+			"net.csy.boosterseat.BoosterSeatClient"
+		],
+		"fabric-datagen": [
+			"net.csy.boosterseat.BoosterSeatDataGenerator"
+		]
+	},
+	"mixins": [
+		"boosterseat.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.4",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
