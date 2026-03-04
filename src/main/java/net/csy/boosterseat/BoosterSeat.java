@@ -1,5 +1,7 @@
 package net.csy.boosterseat;
 
+import net.csy.boosterseat.item.ModItemGroups;
+import net.csy.boosterseat.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -12,6 +14,8 @@ public class BoosterSeat implements ModInitializer {
 	@Override
 	public void onInitialize() {
 
+		ModItems.registerModItems();
+		ModItemGroups.registerItemGroups();
 
 		LOGGER.info("BoosterSeat has Escaped and is now Free!");
 	}
