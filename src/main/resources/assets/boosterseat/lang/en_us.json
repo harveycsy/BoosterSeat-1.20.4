@@ -2,5 +2,10 @@
   "item.boosterseat.woodenspoon": "Wooden Spoon",
   "item.boosterseat.stonespoon": "Stone Spoon",
 
-  "itemgroup.spoons": "BS: Spoons"
+  "block.boosterseat.trashcan": "Trash Can",
+
+  "item.boosterseat.trashcanister": "Canister",
+  "item.boosterseat.trashcanlid": "Canister Lid",
+
+  "itemgroup.boosterseat": "Booster Seat"
 }

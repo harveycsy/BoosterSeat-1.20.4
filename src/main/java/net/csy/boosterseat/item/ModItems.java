@@ -14,9 +14,15 @@ public class ModItems {
     public static final Item WOODENSPOON = registerItem("woodenspoon", new Item(new FabricItemSettings()));
     public static final Item STONESPOON = registerItem("stonespoon", new Item(new FabricItemSettings()));
 
+    public static final Item TRASHCANLID = registerItem("trashcanlid", new Item(new FabricItemSettings()));
+    public static final Item TRASHCANISTER = registerItem("trashcanister", new Item(new FabricItemSettings()));
+
     private static void addItemsToIngredientItemGroup(FabricItemGroupEntries entries) {
         entries.add(WOODENSPOON);
         entries.add(STONESPOON);
+
+        entries.add(TRASHCANLID);
+        entries.add(TRASHCANISTER);
     }
 
     private static Item registerItem(String name, Item item) {
@@ -25,8 +31,6 @@ public class ModItems {
 
     public static void registerModItems() {
         BoosterSeat.LOGGER.info("Registering Modded Items for " + BoosterSeat.MOD_ID);
-
-        ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(ModItems::addItemsToIngredientItemGroup);
     }
 
 }
